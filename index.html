@@ -1,0 +1,1433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LovethLuxe - Girly Products & Accessories</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <script>tailwind.config={theme:{extend:{colors:{primary:'#ff6b9d',secondary:'#a259ff'},borderRadius:{'none':'0px','sm':'4px',DEFAULT:'8px','md':'12px','lg':'16px','xl':'20px','2xl':'24px','3xl':'32px','full':'9999px','button':'8px'}}}}</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+    <style>
+        :where([class^="ri-"])::before { content: "\f3c2"; }
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        input[type="number"]::-webkit-inner-spin-button,
+        input[type="number"]::-webkit-outer-spin-button {
+            -webkit-appearance: none;
+            margin: 0;
+        }
+        .hero-section {
+            background-image: linear-gradient(to right, rgba(255, 255, 255, 0.9) 50%, rgba(255, 255, 255, 0.6) 100%), url('https://readdy.ai/api/search-image?query=A%20beautiful%20and%20elegant%20collection%20of%20girly%20products%20including%20pink%20lip%20gloss%2C%20waist%20beads%2C%20Pinterest%20frames%2C%20and%20facial%20masks%20arranged%20aesthetically%20on%20a%20soft%20pink%20background%20with%20some%20flowers%20and%20decorative%20elements%2C%20high-quality%20product%20photography%20with%20soft%20lighting&width=1200&height=600&seq=hero1&orientation=landscape');
+            background-size: cover;
+            background-position: center right;
+        }
+        .chat-widget-button {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 999;
+        }
+        .chat-widget {
+            position: fixed;
+            bottom: 90px;
+            right: 20px;
+            width: 320px;
+            height: 400px;
+            z-index: 999;
+            display: none;
+        }
+        select {
+            appearance: none;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%23666'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M19 9l-7 7-7-7'%3E%3C/path%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: right 0.5rem center;
+            background-size: 1em;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Header -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3">
+            <div class="flex justify-between items-center">
+                <a href="#" class="text-3xl font-['Pacifico'] text-primary">LovethLuxe</a>
+                
+                <nav class="hidden md:flex items-center space-x-6">
+                    <a href="#" class="text-gray-800 hover:text-primary font-medium">Home</a>
+                    <a href="#" class="text-gray-800 hover:text-primary font-medium">Shop</a>
+                    <a href="#" class="text-gray-800 hover:text-primary font-medium">About</a>
+                    <a href="#" class="text-gray-800 hover:text-primary font-medium">Contact</a>
+                </nav>
+                
+                <div class="flex items-center space-x-4">
+                    <div class="relative w-10 h-10 flex items-center justify-center">
+                        <i class="ri-search-line text-gray-600 ri-lg"></i>
+                    </div>
+                    <div class="relative w-10 h-10 flex items-center justify-center">
+                        <i class="ri-user-line text-gray-600 ri-lg"></i>
+                    </div>
+                    <div class="relative w-10 h-10 flex items-center justify-center">
+                        <i class="ri-shopping-bag-line text-gray-600 ri-lg"></i>
+                        <span class="absolute top-1 right-1 bg-primary text-white text-xs rounded-full w-5 h-5 flex items-center justify-center">3</span>
+                    </div>
+                    <button class="md:hidden w-10 h-10 flex items-center justify-center">
+                        <i class="ri-menu-line text-gray-600 ri-lg"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!--My Hero Section -->
+    <section class="hero-section py-16">
+        <div class="container mx-auto px-4">
+            <div class="w-full md:w-1/2 py-8">
+                <h1 class="text-4xl md:text-5xl font-bold text-gray-800 mb-4">Elevate Your Beauty & Style</h1>
+                <p class="text-lg text-gray-600 mb-8">Discover our collection of Pinterest frames, lip gloss, waist beads, anklets, and facial masks. Handcrafted with love for the modern woman.</p>
+                <div class="flex flex-wrap gap-4">
+                    <button class="bg-primary text-white px-6 py-3 font-medium !rounded-button hover:bg-opacity-90 transition whitespace-nowrap">Shop Now</button>
+                    <button class="bg-white border border-gray-300 text-gray-800 px-6 py-3 font-medium !rounded-button hover:bg-gray-50 transition whitespace-nowrap">View Collections</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--My Featured Categories -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">Our Categories</h2>
+            
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6">
+                <div class="bg-gray-50 rounded-lg p-6 text-center hover:shadow-md transition">
+                    <div class="w-16 h-16 mx-auto mb-4 bg-pink-100 rounded-full flex items-center justify-center">
+                        <i class="ri-image-line text-primary ri-xl"></i>
+                    </div>
+                    <h3 class="font-medium">Pinterest Frames</h3>
+                </div>
+                
+                <div class="bg-gray-50 rounded-lg p-6 text-center hover:shadow-md transition">
+                    <div class="w-16 h-16 mx-auto mb-4 bg-pink-100 rounded-full flex items-center justify-center">
+                        <i class="ri-lip-line text-primary ri-xl"></i>
+                    </div>
+                    <h3 class="font-medium">Lip Gloss</h3>
+                </div>
+                
+                <div class="bg-gray-50 rounded-lg p-6 text-center hover:shadow-md transition">
+                    <div class="w-16 h-16 mx-auto mb-4 bg-pink-100 rounded-full flex items-center justify-center">
+                        <i class="ri-heart-line text-primary ri-xl"></i>
+                    </div>
+                    <h3 class="font-medium">Waist Beads</h3>
+                </div>
+                
+                <div class="bg-gray-50 rounded-lg p-6 text-center hover:shadow-md transition">
+                    <div class="w-16 h-16 mx-auto mb-4 bg-pink-100 rounded-full flex items-center justify-center">
+                        <i class="ri-footprint-line text-primary ri-xl"></i>
+                    </div>
+                    <h3 class="font-medium">Ankle Beads</h3>
+                </div>
+                
+                <div class="bg-gray-50 rounded-lg p-6 text-center hover:shadow-md transition">
+                    <div class="w-16 h-16 mx-auto mb-4 bg-pink-100 rounded-full flex items-center justify-center">
+                        <i class="ri-face-mask-line text-primary ri-xl"></i>
+                    </div>
+                    <h3 class="font-medium">Facial Masks</h3>
+                </div>
+                
+                <div class="bg-gray-50 rounded-lg p-6 text-center hover:shadow-md transition">
+                    <div class="w-16 h-16 mx-auto mb-4 bg-pink-100 rounded-full flex items-center justify-center">
+                        <i class="ri-gift-line text-primary ri-xl"></i>
+                    </div>
+                    <h3 class="font-medium">Accessories</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--My Featured Products -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center mb-12">
+                <h2 class="text-3xl font-bold">Featured Products</h2>
+                <a href="#" class="text-primary font-medium flex items-center">
+                    View All 
+                    <i class="ri-arrow-right-line ml-1"></i>
+                </a>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Product 1 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-md transition">
+                    <div class="h-64 overflow-hidden">
+                        <img src="https://readdy.ai/api/search-image?query=A%20close-up%20of%20a%20beautiful%20pink%20lip%20gloss%20in%20an%20elegant%20transparent%20tube%20with%20gold%20accents%2C%20placed%20on%20a%20soft%20pink%20background%20with%20some%20sparkles%20and%20flower%20petals%2C%20high-quality%20product%20photography%20with%20soft%20lighting&width=500&height=500&seq=prod1&orientation=squarish" alt="Glossy Shine Lip Gloss" class="w-full h-full object-cover object-top">
+                    </div>
+                    <div class="p-4">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-lg font-medium">Glossy Shine Lip Gloss</h3>
+                            <span class="bg-pink-100 text-primary text-xs px-2 py-1 rounded">Best Seller</span>
+                        </div>
+                        <p class="text-gray-600 text-sm mb-3">Long-lasting shine with moisturizing formula</p>
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold text-gray-800">$12.99</span>
+                            <button class="bg-primary text-white p-2 rounded-full w-10 h-10 flex items-center justify-center hover:bg-opacity-90 transition">
+                                <i class="ri-shopping-bag-line"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 2 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-md transition">
+                    <div class="h-64 overflow-hidden">
+                        <img src="https://readdy.ai/api/search-image?query=A%20stylish%20Pinterest%20frame%20with%20a%20beautiful%20floral%20design%2C%20displayed%20on%20a%20soft%20pink%20background%20with%20some%20decorative%20elements%2C%20high-quality%20product%20photography%20with%20soft%20lighting&width=500&height=500&seq=prod2&orientation=squarish" alt="Floral Pinterest Frame" class="w-full h-full object-cover object-top">
+                    </div>
+                    <div class="p-4">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-lg font-medium">Floral Pinterest Frame</h3>
+                            <span class="bg-purple-100 text-secondary text-xs px-2 py-1 rounded">New</span>
+                        </div>
+                        <p class="text-gray-600 text-sm mb-3">Elegant design for your favorite photos</p>
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold text-gray-800">$24.99</span>
+                            <button class="bg-primary text-white p-2 rounded-full w-10 h-10 flex items-center justify-center hover:bg-opacity-90 transition">
+                                <i class="ri-shopping-bag-line"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 3 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-md transition">
+                    <div class="h-64 overflow-hidden">
+                        <img src="https://readdy.ai/api/search-image?query=A%20beautiful%20set%20of%20colorful%20waist%20beads%20with%20various%20beads%20and%20charms%2C%20arranged%20elegantly%20on%20a%20soft%20pink%20background%20with%20some%20decorative%20elements%2C%20high-quality%20product%20photography%20with%20soft%20lighting&width=500&height=500&seq=prod3&orientation=squarish" alt="Crystal Waist Beads" class="w-full h-full object-cover object-top">
+                    </div>
+                    <div class="p-4">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-lg font-medium">Crystal Waist Beads</h3>
+                            <span class="bg-pink-100 text-primary text-xs px-2 py-1 rounded">Popular</span>
+                        </div>
+                        <p class="text-gray-600 text-sm mb-3">Handcrafted with natural stones</p>
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold text-gray-800">$18.99</span>
+                            <button class="bg-primary text-white p-2 rounded-full w-10 h-10 flex items-center justify-center hover:bg-opacity-90 transition">
+                                <i class="ri-shopping-bag-line"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 4 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-md transition">
+                    <div class="h-64 overflow-hidden">
+                        <img src="https://readdy.ai/api/search-image?query=A%20set%20of%20luxurious%20facial%20masks%20including%20sheet%20masks%2C%20under-eye%20patches%2C%20and%20lip%20masks%2C%20arranged%20beautifully%20on%20a%20soft%20pink%20background%20with%20some%20flowers%20and%20decorative%20elements%2C%20high-quality%20product%20photography%20with%20soft%20lighting&width=500&height=500&seq=prod4&orientation=squarish" alt="Hydrating Facial Mask Set" class="w-full h-full object-cover object-top">
+                    </div>
+                    <div class="p-4">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-lg font-medium">Hydrating Mask Set</h3>
+                            <span class="bg-purple-100 text-secondary text-xs px-2 py-1 rounded">Limited</span>
+                        </div>
+                        <p class="text-gray-600 text-sm mb-3">Face, lip, and under-eye masks</p>
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold text-gray-800">$29.99</span>
+                            <button class="bg-primary text-white p-2 rounded-full w-10 h-10 flex items-center justify-center hover:bg-opacity-90 transition">
+                                <i class="ri-shopping-bag-line"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--My Product Detail Section -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <!-- Product Images -->
+                <div class="space-y-4">
+                    <div class="bg-gray-100 rounded-lg overflow-hidden h-96">
+                        <img src="https://readdy.ai/api/search-image?query=A%20close-up%20detailed%20view%20of%20a%20beautiful%20pink%20lip%20gloss%20in%20an%20elegant%20transparent%20tube%20with%20gold%20accents%2C%20displayed%20on%20a%20soft%20pink%20background%20with%20some%20sparkles%20and%20flower%20petals%2C%20high-quality%20product%20photography%20with%20soft%20lighting%20and%20multiple%20angles&width=600&height=600&seq=detail1&orientation=squarish" alt="Glossy Shine Lip Gloss" class="w-full h-full object-cover object-top">
+                    </div>
+                    <div class="grid grid-cols-4 gap-4">
+                        <div class="bg-gray-100 rounded-lg overflow-hidden h-24 cursor-pointer border-2 border-primary">
+                            <img src="https://readdy.ai/api/search-image?query=A%20close-up%20of%20a%20pink%20lip%20gloss%20tube%20on%20pink%20background%2C%20product%20photography&width=150&height=150&seq=thumb1&orientation=squarish" alt="Thumbnail 1" class="w-full h-full object-cover object-top">
+                        </div>
+                        <div class="bg-gray-100 rounded-lg overflow-hidden h-24 cursor-pointer">
+                            <img src="https://readdy.ai/api/search-image?query=A%20pink%20lip%20gloss%20with%20the%20cap%20open%20showing%20the%20applicator%2C%20product%20photography&width=150&height=150&seq=thumb2&orientation=squarish" alt="Thumbnail 2" class="w-full h-full object-cover object-top">
+                        </div>
+                        <div class="bg-gray-100 rounded-lg overflow-hidden h-24 cursor-pointer">
+                            <img src="https://readdy.ai/api/search-image?query=A%20swatch%20of%20pink%20lip%20gloss%20on%20a%20white%20background%2C%20product%20photography&width=150&height=150&seq=thumb3&orientation=squarish" alt="Thumbnail 3" class="w-full h-full object-cover object-top">
+                        </div>
+                        <div class="bg-gray-100 rounded-lg overflow-hidden h-24 cursor-pointer">
+                            <img src="https://readdy.ai/api/search-image?query=Multiple%20pink%20lip%20gloss%20tubes%20arranged%20together%2C%20product%20photography&width=150&height=150&seq=thumb4&orientation=squarish" alt="Thumbnail 4" class="w-full h-full object-cover object-top">
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product Info -->
+                <div>
+                    <span class="text-primary font-medium">Lip Gloss</span>
+                    <h1 class="text-3xl font-bold mt-2 mb-4">Glossy Shine Lip Gloss - Pink Shimmer</h1>
+                    
+                    <div class="flex items-center mb-4">
+                        <div class="flex text-yellow-400">
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-half-fill"></i>
+                        </div>
+                        <span class="text-gray-600 ml-2">4.7 (128 reviews)</span>
+                    </div>
+                    
+                    <p class="text-2xl font-bold text-gray-800 mb-4">$12.99</p>
+                    
+                    <p class="text-gray-600 mb-6">Our bestselling lip gloss provides long-lasting shine with a moisturizing formula. Enriched with vitamin E and jojoba oil for smooth, hydrated lips. Non-sticky formula with a subtle vanilla scent.</p>
+                    
+                    <div class="mb-6">
+                        <h3 class="font-medium mb-2">Color</h3>
+                        <div class="flex space-x-3">
+                            <div class="w-8 h-8 rounded-full bg-pink-300 cursor-pointer border-2 border-gray-300"></div>
+                            <div class="w-8 h-8 rounded-full bg-red-300 cursor-pointer"></div>
+                            <div class="w-8 h-8 rounded-full bg-purple-300 cursor-pointer"></div>
+                            <div class="w-8 h-8 rounded-full bg-orange-300 cursor-pointer"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="mb-8">
+                        <h3 class="font-medium mb-2">Quantity</h3>
+                        <div class="flex items-center border border-gray-300 rounded w-32">
+                            <button class="w-10 h-10 flex items-center justify-center text-gray-600 hover:bg-gray-100">-</button>
+                            <input type="number" value="1" class="w-12 h-10 text-center border-none focus:outline-none">
+                            <button class="w-10 h-10 flex items-center justify-center text-gray-600 hover:bg-gray-100">+</button>
+                        </div>
+                    </div>
+                    
+                    <div class="flex flex-wrap gap-4 mb-8">
+                        <button class="bg-primary text-white px-8 py-3 font-medium !rounded-button hover:bg-opacity-90 transition flex items-center whitespace-nowrap">
+                            <i class="ri-shopping-bag-line mr-2"></i>
+                            Add to Cart
+                        </button>
+                        <button class="bg-white border border-gray-300 text-gray-800 px-8 py-3 font-medium !rounded-button hover:bg-gray-50 transition flex items-center whitespace-nowrap">
+                            <i class="ri-heart-line mr-2"></i>
+                            Wishlist
+                        </button>
+                    </div>
+                    
+                    <div class="border-t border-gray-200 pt-6">
+                        <div class="flex items-center mb-3">
+                            <div class="w-6 h-6 flex items-center justify-center mr-3">
+                                <i class="ri-truck-line text-primary"></i>
+                            </div>
+                            <span>Free shipping on orders over $50</span>
+                        </div>
+                        <div class="flex items-center mb-3">
+                            <div class="w-6 h-6 flex items-center justify-center mr-3">
+                                <i class="ri-refresh-line text-primary"></i>
+                            </div>
+                            <span>30-day easy returns</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-6 h-6 flex items-center justify-center mr-3">
+                                <i class="ri-shield-check-line text-primary"></i>
+                            </div>
+                            <span>Secure payment</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--My Payment Integration Section -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">Secure Payment Options</h2>
+            
+            <div class="bg-white rounded-lg shadow-sm p-8 max-w-3xl mx-auto">
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-4">Choose Payment Method</h3>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                        <div class="border border-gray-200 rounded p-4 cursor-pointer hover:border-primary transition flex items-center justify-center">
+                            <div class="w-6 h-6 flex items-center justify-center mr-3">
+                                <i class="ri-bank-line text-primary ri-lg"></i>
+                            </div>
+                            <span>Bank Transfer</span>
+                        </div>
+                        <div class="border border-gray-200 rounded p-4 cursor-pointer hover:border-primary transition flex items-center justify-center">
+                            <div class="w-6 h-6 flex items-center justify-center mr-3">
+                                <i class="ri-visa-line text-primary ri-lg"></i>
+                            </div>
+                            <span>Credit Card</span>
+                        </div>
+                        <div class="border border-gray-200 rounded p-4 cursor-pointer hover:border-primary transition flex items-center justify-center">
+                            <div class="w-6 h-6 flex items-center justify-center mr-3">
+                                <i class="ri-paypal-line text-primary ri-lg"></i>
+                            </div>
+                            <span>PayPal</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-4">Bank Transfer Details</h3>
+                    
+                    <div class="bg-gray-50 rounded-lg p-6">
+                        <div class="mb-4">
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-600">Bank Name:</span>
+                                <span class="font-medium">First National Bank</span>
+                            </div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-600">Account Name:</span>
+                                <span class="font-medium">LovethLuxe Beauty</span>
+                            </div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-600">Account Number:</span>
+                                <span class="font-medium">**** **** 5678</span>
+                                <button class="text-primary text-sm">Show</button>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-gray-600">Sort Code:</span>
+                                <span class="font-medium">**-**-24</span>
+                                <button class="text-primary text-sm">Show</button>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-6">
+                            <p class="text-sm text-gray-600 mb-4">Please use your order number as payment reference</p>
+                            <div class="flex items-center bg-pink-50 text-primary p-3 rounded-lg">
+                                <div class="w-6 h-6 flex items-center justify-center mr-2">
+                                    <i class="ri-information-line"></i>
+                                </div>
+                                <p class="text-sm">Your order will be processed once payment is confirmed</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-4">Upload Payment Confirmation</h3>
+                    
+                    <div class="border-2 border-dashed border-gray-300 rounded-lg p-6 text-center">
+                        <div class="w-12 h-12 mx-auto mb-4 flex items-center justify-center bg-pink-100 rounded-full">
+                            <i class="ri-upload-2-line text-primary ri-lg"></i>
+                        </div>
+                        <p class="mb-4">Drag and drop your payment receipt here or click to browse</p>
+                        <button class="bg-white border border-primary text-primary px-6 py-2 rounded-button hover:bg-pink-50 transition whitespace-nowrap">Upload Receipt</button>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-semibold mb-4">Transaction Status</h3>
+                    
+                    <div class="relative">
+                        <div class="absolute left-6 top-0 h-full w-0.5 bg-gray-200"></div>
+                        
+                        <div class="relative flex items-start mb-6">
+                            <div class="flex-shrink-0 w-12 h-12 flex items-center justify-center bg-primary rounded-full z-10">
+                                <i class="ri-check-line text-white ri-lg"></i>
+                            </div>
+                            <div class="ml-4 pt-2">
+                                <h4 class="font-medium">Order Placed</h4>
+                                <p class="text-sm text-gray-600">May 23, 2025 - 10:30 AM</p>
+                            </div>
+                        </div>
+                        
+                        <div class="relative flex items-start mb-6">
+                            <div class="flex-shrink-0 w-12 h-12 flex items-center justify-center bg-primary rounded-full z-10">
+                                <i class="ri-check-line text-white ri-lg"></i>
+                            </div>
+                            <div class="ml-4 pt-2">
+                                <h4 class="font-medium">Payment Initiated</h4>
+                                <p class="text-sm text-gray-600">May 23, 2025 - 10:35 AM</p>
+                            </div>
+                        </div>
+                        
+                        <div class="relative flex items-start mb-6">
+                            <div class="flex-shrink-0 w-12 h-12 flex items-center justify-center bg-gray-200 rounded-full z-10">
+                                <i class="ri-time-line text-gray-500 ri-lg"></i>
+                            </div>
+                            <div class="ml-4 pt-2">
+                                <h4 class="font-medium text-gray-500">Payment Confirmation</h4>
+                                <p class="text-sm text-gray-500">Awaiting confirmation</p>
+                            </div>
+                        </div>
+                        
+                        <div class="relative flex items-start">
+                            <div class="flex-shrink-0 w-12 h-12 flex items-center justify-center bg-gray-200 rounded-full z-10">
+                                <i class="ri-truck-line text-gray-500 ri-lg"></i>
+                            </div>
+                            <div class="ml-4 pt-2">
+                                <h4 class="font-medium text-gray-500">Order Processing</h4>
+                                <p class="text-sm text-gray-500">Pending payment confirmation</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--My Chat & Customer Support -->
+    <div class="chat-widget-button">
+        <button id="chatButton" class="bg-primary text-white p-4 rounded-full shadow-lg hover:bg-opacity-90 transition w-16 h-16 flex items-center justify-center">
+            <i class="ri-message-3-line ri-xl"></i>
+        </button>
+    </div>
+    
+    <div id="chatWidget" class="chat-widget bg-white rounded-xl shadow-xl overflow-hidden flex flex-col">
+        <div class="bg-primary p-4 text-white flex justify-between items-center">
+            <div class="flex items-center">
+                <div class="w-10 h-10 rounded-full bg-white flex items-center justify-center mr-3">
+                    <span class="font-['Pacifico'] text-primary">L</span>
+                </div>
+                <div>
+                    <h3 class="font-medium">LovethLuxe Support</h3>
+                    <div class="flex items-center text-xs">
+                        <span class="w-2 h-2 bg-green-400 rounded-full mr-1"></span>
+                        <span>Online</span>
+                    </div>
+                </div>
+            </div>
+            <button id="closeChat" class="text-white hover:text-gray-200">
+                <i class="ri-close-line ri-lg"></i>
+            </button>
+        </div>
+        
+        <div class="flex-1 p-4 overflow-y-auto bg-gray-50" id="chatMessages">
+            <div class="flex mb-4">
+                <div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center flex-shrink-0">
+                    <span class="text-white font-['Pacifico'] text-xs">L</span>
+                </div>
+                <div class="ml-2 bg-white p-3 rounded-lg rounded-tl-none max-w-[80%]">
+                    <p class="text-sm">Hello! Welcome to LovethLuxe. How can I help you today?</p>
+                    <span class="text-xs text-gray-500 mt-1 block">10:30 AM</span>
+                </div>
+            </div>
+            
+            <div class="flex justify-end mb-4">
+                <div class="mr-2 bg-primary text-white p-3 rounded-lg rounded-tr-none max-w-[80%]">
+                    <p class="text-sm">Hi! I'm interested in your lip gloss collection. Do you have any with SPF?</p>
+                    <span class="text-xs text-white text-opacity-80 mt-1 block">10:32 AM</span>
+                </div>
+                <div class="w-8 h-8 rounded-full bg-gray-200 flex items-center justify-center flex-shrink-0">
+                    <span class="text-gray-600 text-xs">You</span>
+                </div>
+            </div>
+            
+            <div class="flex mb-4">
+                <div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center flex-shrink-0">
+                    <span class="text-white font-['Pacifico'] text-xs">L</span>
+                </div>
+                <div class="ml-2 bg-white p-3 rounded-lg rounded-tl-none max-w-[80%]">
+                    <p class="text-sm">Yes, we do! Our "Sun Kiss" collection has SPF 15. Would you like me to send you more details about it?</p>
+                    <span class="text-xs text-gray-500 mt-1 block">10:34 AM</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="p-3 border-t">
+            <div class="flex mb-2">
+                <button class="p-2 text-gray-500 hover:text-primary">
+                    <i class="ri-image-line"></i>
+                </button>
+                <button class="p-2 text-gray-500 hover:text-primary">
+                    <i class="ri-emotion-line"></i>
+                </button>
+                <button class="p-2 text-gray-500 hover:text-primary">
+                    <i class="ri-attachment-2"></i>
+                </button>
+            </div>
+            <div class="flex">
+                <input type="text" placeholder="Type a message..." class="flex-1 border border-gray-300 rounded-l-lg p-2 focus:outline-none focus:border-primary">
+                <button class="bg-primary text-white px-4 py-2 rounded-r-lg hover:bg-opacity-90 transition">
+                    <i class="ri-send-plane-fill"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!--My Delivery System Section -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">Delivery Options</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <div>
+                    <h3 class="text-xl font-semibold mb-6">Delivery Calculator</h3>
+                    
+                    <div class="bg-gray-50 rounded-lg p-6">
+                        <div class="mb-4">
+                            <label class="block text-gray-700 mb-2">Delivery Location</label>
+                            <select class="w-full border border-gray-300 rounded p-3 focus:outline-none focus:border-primary pr-8">
+                                <option>Select your location</option>
+                                <option>Lagos - Mainland</option>
+                                <option>Lagos - Island</option>
+                                <option>Abuja</option>
+                                <option>Port Harcourt</option>
+                                <option>Other Cities</option>
+                            </select>
+                        </div>
+                        
+                        <div class="mb-4">
+                            <label class="block text-gray-700 mb-2">Package Weight</label>
+                            <div class="flex items-center border border-gray-300 rounded overflow-hidden">
+                                <input type="number" value="0.5" class="flex-1 p-3 border-none focus:outline-none">
+                                <span class="bg-gray-100 px-3 py-3 text-gray-600">kg</span>
+                            </div>
+                        </div>
+                        
+                        <div class="mb-6">
+                            <label class="block text-gray-700 mb-2">Delivery Speed</label>
+                            <div class="grid grid-cols-2 gap-4">
+                                <div class="border border-primary bg-pink-50 rounded p-3 cursor-pointer flex items-start">
+                                    <input type="radio" name="delivery-speed" class="mt-1 mr-2" checked>
+                                    <div>
+                                        <span class="block font-medium">Standard</span>
+                                        <span class="text-sm text-gray-600">3-5 business days</span>
+                                    </div>
+                                </div>
+                                <div class="border border-gray-200 rounded p-3 cursor-pointer flex items-start">
+                                    <input type="radio" name="delivery-speed" class="mt-1 mr-2">
+                                    <div>
+                                        <span class="block font-medium">Express</span>
+                                        <span class="text-sm text-gray-600">1-2 business days</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="bg-white rounded-lg p-4 border border-gray-200">
+                            <div class="flex justify-between items-center mb-2">
+                                <span class="text-gray-600">Delivery Fee:</span>
+                                <span class="font-bold">$8.99</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span class="text-gray-600">Estimated Delivery:</span>
+                                <span>May 26-28, 2025</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-semibold mb-6">Delivery Tracking</h3>
+                    
+                    <div class="bg-gray-50 rounded-lg p-6">
+                        <div class="mb-6">
+                            <label class="block text-gray-700 mb-2">Track Your Order</label>
+                            <div class="flex">
+                                <input type="text" placeholder="Enter tracking number" class="flex-1 border border-gray-300 rounded-l p-3 focus:outline-none focus:border-primary">
+                                <button class="bg-primary text-white px-6 py-3 rounded-r hover:bg-opacity-90 transition whitespace-nowrap">Track</button>
+                            </div>
+                        </div>
+                        
+                        <div class="mb-6">
+                            <h4 class="font-medium mb-3">Recent Order</h4>
+                            <div class="bg-white rounded-lg p-4 border border-gray-200">
+                                <div class="flex justify-between items-center mb-2">
+                                    <span class="font-medium">Order #LTL8765</span>
+                                    <span class="bg-green-100 text-green-800 text-xs px-2 py-1 rounded">In Transit</span>
+                                </div>
+                                <div class="flex justify-between items-center text-sm text-gray-600 mb-4">
+                                    <span>May 20, 2025</span>
+                                    <span>2 items</span>
+                                </div>
+                                
+                                <div class="relative pt-2">
+                                    <div class="flex items-center mb-2">
+                                        <div class="w-6 h-6 rounded-full bg-primary flex items-center justify-center mr-3">
+                                            <i class="ri-check-line text-white text-xs"></i>
+                                        </div>
+                                        <div>
+                                            <span class="block text-sm font-medium">Order Processed</span>
+                                            <span class="text-xs text-gray-500">May 20, 2025</span>
+                                        </div>
+                                    </div>
+                                    <div class="w-0.5 h-6 bg-primary ml-3"></div>
+                                    <div class="flex items-center mb-2">
+                                        <div class="w-6 h-6 rounded-full bg-primary flex items-center justify-center mr-3">
+                                            <i class="ri-check-line text-white text-xs"></i>
+                                        </div>
+                                        <div>
+                                            <span class="block text-sm font-medium">Shipped</span>
+                                            <span class="text-xs text-gray-500">May 21, 2025</span>
+                                        </div>
+                                    </div>
+                                    <div class="w-0.5 h-6 bg-gray-300 ml-3"></div>
+                                    <div class="flex items-center mb-2">
+                                        <div class="w-6 h-6 rounded-full bg-gray-300 flex items-center justify-center mr-3">
+                                            <i class="ri-truck-line text-gray-500 text-xs"></i>
+                                        </div>
+                                        <div>
+                                            <span class="block text-sm font-medium text-gray-500">Out for Delivery</span>
+                                            <span class="text-xs text-gray-500">Estimated: May 24, 2025</span>
+                                        </div>
+                                    </div>
+                                    <div class="w-0.5 h-6 bg-gray-300 ml-3"></div>
+                                    <div class="flex items-center">
+                                        <div class="w-6 h-6 rounded-full bg-gray-300 flex items-center justify-center mr-3">
+                                            <i class="ri-home-line text-gray-500 text-xs"></i>
+                                        </div>
+                                        <div>
+                                            <span class="block text-sm font-medium text-gray-500">Delivered</span>
+                                            <span class="text-xs text-gray-500">Pending</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <h4 class="font-medium mb-3">Delivery Address</h4>
+                            <div class="bg-white rounded-lg p-4 border border-gray-200">
+                                <div class="flex justify-between items-start">
+                                    <div>
+                                        <p class="font-medium">Olivia Johnson</p>
+                                        <p class="text-sm text-gray-600 mt-1">123 Victoria Island</p>
+                                        <p class="text-sm text-gray-600">Lagos, Nigeria</p>
+                                        <p class="text-sm text-gray-600 mt-1">+234 812 345 6789</p>
+                                    </div>
+                                    <button class="text-primary text-sm">Edit</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--My Checkout Process -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">Checkout</h2>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <div class="lg:col-span-2">
+                    <div class="bg-white rounded-lg shadow-sm p-6 mb-6">
+                        <h3 class="text-xl font-semibold mb-6">Delivery Information</h3>
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+                            <div>
+                                <label class="block text-gray-700 mb-2">First Name</label>
+                                <input type="text" class="w-full border border-gray-300 rounded p-3 focus:outline-none focus:border-primary" value="Olivia">
+                            </div>
+                            <div>
+                                <label class="block text-gray-700 mb-2">Last Name</label>
+                                <input type="text" class="w-full border border-gray-300 rounded p-3 focus:outline-none focus:border-primary" value="Johnson">
+                            </div>
+                        </div>
+                        
+                        <div class="mb-4">
+                            <label class="block text-gray-700 mb-2">Phone Number</label>
+                            <input type="tel" class="w-full border border-gray-300 rounded p-3 focus:outline-none focus:border-primary" value="+234 812 345 6789">
+                        </div>
+                        
+                        <div class="mb-4">
+                            <label class="block text-gray-700 mb-2">Email Address</label>
+                            <input type="email" class="w-full border border-gray-300 rounded p-3 focus:outline-none focus:border-primary" value="olivia.johnson@example.com">
+                        </div>
+                        
+                        <div class="mb-4">
+                            <label class="block text-gray-700 mb-2">Address</label>
+                            <input type="text" class="w-full border border-gray-300 rounded p-3 focus:outline-none focus:border-primary" value="123 Victoria Island">
+                        </div>
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                            <div>
+                                <label class="block text-gray-700 mb-2">City</label>
+                                <input type="text" class="w-full border border-gray-300 rounded p-3 focus:outline-none focus:border-primary" value="Lagos">
+                            </div>
+                            <div>
+                                <label class="block text-gray-700 mb-2">State</label>
+                                <input type="text" class="w-full border border-gray-300 rounded p-3 focus:outline-none focus:border-primary" value="Lagos State">
+                            </div>
+                            <div>
+                                <label class="block text-gray-700 mb-2">Postal Code</label>
+                                <input type="text" class="w-full border border-gray-300 rounded p-3 focus:outline-none focus:border-primary" value="101233">
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white rounded-lg shadow-sm p-6 mb-6">
+                        <h3 class="text-xl font-semibold mb-6">Delivery Method</h3>
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div class="border border-primary bg-pink-50 rounded-lg p-4 cursor-pointer">
+                                <div class="flex items-start">
+                                    <input type="radio" name="delivery-method" class="mt-1 mr-3" checked>
+                                    <div class="flex-1">
+                                        <div class="flex justify-between items-center mb-1">
+                                            <span class="font-medium">Standard Delivery</span>
+                                            <span class="font-bold">$8.99</span>
+                                        </div>
+                                        <p class="text-sm text-gray-600">3-5 business days</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="border border-gray-200 rounded-lg p-4 cursor-pointer">
+                                <div class="flex items-start">
+                                    <input type="radio" name="delivery-method" class="mt-1 mr-3">
+                                    <div class="flex-1">
+                                        <div class="flex justify-between items-center mb-1">
+                                            <span class="font-medium">Express Delivery</span>
+                                            <span class="font-bold">$14.99</span>
+                                        </div>
+                                        <p class="text-sm text-gray-600">1-2 business days</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white rounded-lg shadow-sm p-6">
+                        <h3 class="text-xl font-semibold mb-6">Payment Method</h3>
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
+                            <div class="border border-primary bg-pink-50 rounded-lg p-4 cursor-pointer">
+                                <div class="flex items-center">
+                                    <input type="radio" name="payment-method" class="mr-3" checked>
+                                    <div class="w-6 h-6 flex items-center justify-center mr-2">
+                                        <i class="ri-bank-line text-primary"></i>
+                                    </div>
+                                    <span>Bank Transfer</span>
+                                </div>
+                            </div>
+                            
+                            <div class="border border-gray-200 rounded-lg p-4 cursor-pointer">
+                                <div class="flex items-center">
+                                    <input type="radio" name="payment-method" class="mr-3">
+                                    <div class="w-6 h-6 flex items-center justify-center mr-2">
+                                        <i class="ri-visa-line text-blue-500"></i>
+                                    </div>
+                                    <span>Credit Card</span>
+                                </div>
+                            </div>
+                            
+                            <div class="border border-gray-200 rounded-lg p-4 cursor-pointer">
+                                <div class="flex items-center">
+                                    <input type="radio" name="payment-method" class="mr-3">
+                                    <div class="w-6 h-6 flex items-center justify-center mr-2">
+                                        <i class="ri-paypal-line text-blue-700"></i>
+                                    </div>
+                                    <span>PayPal</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="bg-gray-50 rounded-lg p-4 mb-6">
+                            <div class="flex items-center mb-3">
+                                <div class="w-6 h-6 flex items-center justify-center mr-2">
+                                    <i class="ri-bank-line text-primary"></i>
+                                </div>
+                                <h4 class="font-medium">Bank Transfer Details</h4>
+                            </div>
+                            
+                            <div class="ml-8">
+                                <div class="flex justify-between mb-1">
+                                    <span class="text-sm text-gray-600">Bank:</span>
+                                    <span class="text-sm">First National Bank</span>
+                                </div>
+                                <div class="flex justify-between mb-1">
+                                    <span class="text-sm text-gray-600">Account Name:</span>
+                                    <span class="text-sm">LovethLuxe Beauty</span>
+                                </div>
+                                <div class="flex justify-between mb-1">
+                                    <span class="text-sm text-gray-600">Account Number:</span>
+                                    <span class="text-sm">**** **** 5678</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-sm text-gray-600">Reference:</span>
+                                    <span class="text-sm font-medium">ORD-12345</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center">
+                            <input type="checkbox" id="terms" class="mr-3" checked>
+                            <label for="terms" class="text-sm text-gray-600">I agree to the <a href="#" class="text-primary">Terms and Conditions</a> and <a href="#" class="text-primary">Privacy Policy</a></label>
+                        </div>
+                    </div>
+                </div>
+                
+                <div>
+                    <div class="bg-white rounded-lg shadow-sm p-6 sticky top-24">
+                        <h3 class="text-xl font-semibold mb-6">Order Summary</h3>
+                        
+                        <div class="mb-6">
+                            <div class="flex items-center justify-between mb-4">
+                                <div class="flex items-center">
+                                    <div class="w-16 h-16 bg-gray-100 rounded overflow-hidden flex-shrink-0">
+                                        <img src="https://readdy.ai/api/search-image?query=A%20close-up%20of%20a%20pink%20lip%20gloss%20in%20an%20elegant%20tube&width=100&height=100&seq=cart1&orientation=squarish" alt="Lip Gloss" class="w-full h-full object-cover object-top">
+                                    </div>
+                                    <div class="ml-3">
+                                        <h4 class="font-medium">Glossy Shine Lip Gloss</h4>
+                                        <p class="text-sm text-gray-600">Pink Shimmer</p>
+                                        <p class="text-sm text-gray-600">Qty: 2</p>
+                                    </div>
+                                </div>
+                                <span class="font-medium">$25.98</span>
+                            </div>
+                            
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center">
+                                    <div class="w-16 h-16 bg-gray-100 rounded overflow-hidden flex-shrink-0">
+                                        <img src="https://readdy.ai/api/search-image?query=A%20beautiful%20facial%20mask%20package%20on%20pink%20background&width=100&height=100&seq=cart2&orientation=squarish" alt="Facial Mask" class="w-full h-full object-cover object-top">
+                                    </div>
+                                    <div class="ml-3">
+                                        <h4 class="font-medium">Hydrating Facial Mask</h4>
+                                        <p class="text-sm text-gray-600">Rose Extract</p>
+                                        <p class="text-sm text-gray-600">Qty: 1</p>
+                                    </div>
+                                </div>
+                                <span class="font-medium">$12.99</span>
+                            </div>
+                        </div>
+                        
+                        <div class="border-t border-gray-200 pt-4 mb-4">
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-600">Subtotal</span>
+                                <span class="font-medium">$38.97</span>
+                            </div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-600">Delivery</span>
+                                <span class="font-medium">$8.99</span>
+                            </div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-600">Tax</span>
+                                <span class="font-medium">$2.34</span>
+                            </div>
+                        </div>
+                        
+                        <div class="border-t border-gray-200 pt-4 mb-6">
+                            <div class="flex justify-between">
+                                <span class="font-bold">Total</span>
+                                <span class="font-bold text-xl">$50.30</span>
+                            </div>
+                        </div>
+                        
+                        <button class="w-full bg-primary text-white py-3 rounded-button font-medium hover:bg-opacity-90 transition whitespace-nowrap">Place Order</button>
+                        
+                        <div class="mt-4 flex justify-center">
+                            <div class="flex items-center text-sm text-gray-500">
+                                <div class="w-4 h-4 flex items-center justify-center mr-1">
+                                    <i class="ri-lock-line"></i>
+                                </div>
+                                <span>Secure Checkout</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--My Customer Account Dashboard -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">My Account</h2>
+            
+            <div class="bg-white rounded-lg shadow-sm overflow-hidden">
+                <div class="flex flex-wrap">
+                    <!-- Sidebar -->
+                    <div class="w-full md:w-1/4 bg-gray-50 p-6">
+                        <div class="flex items-center mb-8">
+                            <div class="w-12 h-12 rounded-full bg-primary flex items-center justify-center mr-3">
+                                <span class="text-white font-medium">OJ</span>
+                            </div>
+                            <div>
+                                <h3 class="font-medium">Olivia Johnson</h3>
+                                <p class="text-sm text-gray-600">Member since May 2025</p>
+                            </div>
+                        </div>
+                        
+                        <nav>
+                            <a href="#" class="flex items-center py-3 px-4 bg-pink-50 text-primary rounded-lg mb-2">
+                                <div class="w-5 h-5 flex items-center justify-center mr-3">
+                                    <i class="ri-shopping-bag-line"></i>
+                                </div>
+                                <span>Orders</span>
+                            </a>
+                            <a href="#" class="flex items-center py-3 px-4 text-gray-700 hover:bg-gray-100 rounded-lg mb-2">
+                                <div class="w-5 h-5 flex items-center justify-center mr-3">
+                                    <i class="ri-map-pin-line"></i>
+                                </div>
+                                <span>Addresses</span>
+                            </a>
+                            <a href="#" class="flex items-center py-3 px-4 text-gray-700 hover:bg-gray-100 rounded-lg mb-2">
+                                <div class="w-5 h-5 flex items-center justify-center mr-3">
+                                    <i class="ri-bank-card-line"></i>
+                                </div>
+                                <span>Payment Methods</span>
+                            </a>
+                            <a href="#" class="flex items-center py-3 px-4 text-gray-700 hover:bg-gray-100 rounded-lg mb-2">
+                                <div class="w-5 h-5 flex items-center justify-center mr-3">
+                                    <i class="ri-message-3-line"></i>
+                                </div>
+                                <span>Chat History</span>
+                            </a>
+                            <a href="#" class="flex items-center py-3 px-4 text-gray-700 hover:bg-gray-100 rounded-lg mb-2">
+                                <div class="w-5 h-5 flex items-center justify-center mr-3">
+                                    <i class="ri-user-settings-line"></i>
+                                </div>
+                                <span>Account Settings</span>
+                            </a>
+                            <a href="#" class="flex items-center py-3 px-4 text-gray-700 hover:bg-gray-100 rounded-lg">
+                                <div class="w-5 h-5 flex items-center justify-center mr-3">
+                                    <i class="ri-logout-box-line"></i>
+                                </div>
+                                <span>Logout</span>
+                            </a>
+                        </nav>
+                    </div>
+                    
+                    <!-- Main Content -->
+                    <div class="w-full md:w-3/4 p-6">
+                        <div class="flex justify-between items-center mb-6">
+                            <h3 class="text-xl font-semibold">My Orders</h3>
+                            <div class="relative">
+                                <select class="border border-gray-300 rounded-lg py-2 pl-3 pr-10 focus:outline-none focus:border-primary text-sm">
+                                    <option>All Orders</option>
+                                    <option>Processing</option>
+                                    <option>Shipped</option>
+                                    <option>Delivered</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="overflow-x-auto">
+                            <table class="w-full">
+                                <thead>
+                                    <tr class="bg-gray-50">
+                                        <th class="py-3 px-4 text-left text-sm font-medium text-gray-600">Order ID</th>
+                                        <th class="py-3 px-4 text-left text-sm font-medium text-gray-600">Date</th>
+                                        <th class="py-3 px-4 text-left text-sm font-medium text-gray-600">Items</th>
+                                        <th class="py-3 px-4 text-left text-sm font-medium text-gray-600">Total</th>
+                                        <th class="py-3 px-4 text-left text-sm font-medium text-gray-600">Status</th>
+                                        <th class="py-3 px-4 text-left text-sm font-medium text-gray-600">Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr class="border-b border-gray-200">
+                                        <td class="py-4 px-4 text-sm">#ORD-12345</td>
+                                        <td class="py-4 px-4 text-sm">May 23, 2025</td>
+                                        <td class="py-4 px-4 text-sm">3 items</td>
+                                        <td class="py-4 px-4 text-sm font-medium">$50.30</td>
+                                        <td class="py-4 px-4">
+                                            <span class="bg-yellow-100 text-yellow-800 text-xs px-2 py-1 rounded">Processing</span>
+                                        </td>
+                                        <td class="py-4 px-4">
+                                            <button class="text-primary text-sm">View</button>
+                                        </td>
+                                    </tr>
+                                    <tr class="border-b border-gray-200">
+                                        <td class="py-4 px-4 text-sm">#ORD-12344</td>
+                                        <td class="py-4 px-4 text-sm">May 15, 2025</td>
+                                        <td class="py-4 px-4 text-sm">2 items</td>
+                                        <td class="py-4 px-4 text-sm font-medium">$35.99</td>
+                                        <td class="py-4 px-4">
+                                            <span class="bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded">Shipped</span>
+                                        </td>
+                                        <td class="py-4 px-4">
+                                            <button class="text-primary text-sm">View</button>
+                                        </td>
+                                    </tr>
+                                    <tr class="border-b border-gray-200">
+                                        <td class="py-4 px-4 text-sm">#ORD-12343</td>
+                                        <td class="py-4 px-4 text-sm">May 5, 2025</td>
+                                        <td class="py-4 px-4 text-sm">1 item</td>
+                                        <td class="py-4 px-4 text-sm font-medium">$18.99</td>
+                                        <td class="py-4 px-4">
+                                            <span class="bg-green-100 text-green-800 text-xs px-2 py-1 rounded">Delivered</span>
+                                        </td>
+                                        <td class="py-4 px-4">
+                                            <button class="text-primary text-sm">View</button>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        
+                        <div class="mt-8">
+                            <h3 class="text-xl font-semibold mb-6">Saved Addresses</h3>
+                            
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                <div class="border border-gray-200 rounded-lg p-4 relative">
+                                    <div class="absolute top-4 right-4 flex space-x-2">
+                                        <button class="text-gray-400 hover:text-primary">
+                                            <i class="ri-pencil-line"></i>
+                                        </button>
+                                        <button class="text-gray-400 hover:text-red-500">
+                                            <i class="ri-delete-bin-line"></i>
+                                        </button>
+                                    </div>
+                                    
+                                    <div class="flex items-start mb-3">
+                                        <div class="w-6 h-6 flex items-center justify-center bg-primary text-white rounded-full mr-2 flex-shrink-0">
+                                            <i class="ri-home-line text-xs"></i>
+                                        </div>
+                                        <div>
+                                            <h4 class="font-medium">Home</h4>
+                                            <p class="text-sm text-gray-600 mt-1">Olivia Johnson</p>
+                                            <p class="text-sm text-gray-600">123 Victoria Island</p>
+                                            <p class="text-sm text-gray-600">Lagos, Nigeria</p>
+                                            <p class="text-sm text-gray-600 mt-1">+234 812 345 6789</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="flex items-center mt-3">
+                                        <input type="radio" name="default-address" class="mr-2" checked>
+                                        <label class="text-sm text-gray-600">Default address</label>
+                                    </div>
+                                </div>
+                                
+                                <div class="border border-gray-200 rounded-lg p-4 relative">
+                                    <div class="absolute top-4 right-4 flex space-x-2">
+                                        <button class="text-gray-400 hover:text-primary">
+                                            <i class="ri-pencil-line"></i>
+                                        </button>
+                                        <button class="text-gray-400 hover:text-red-500">
+                                            <i class="ri-delete-bin-line"></i>
+                                        </button>
+                                    </div>
+                                    
+                                    <div class="flex items-start mb-3">
+                                        <div class="w-6 h-6 flex items-center justify-center bg-gray-200 text-gray-600 rounded-full mr-2 flex-shrink-0">
+                                            <i class="ri-building-line text-xs"></i>
+                                        </div>
+                                        <div>
+                                            <h4 class="font-medium">Office</h4>
+                                            <p class="text-sm text-gray-600 mt-1">Olivia Johnson</p>
+                                            <p class="text-sm text-gray-600">45 Broad Street</p>
+                                            <p class="text-sm text-gray-600">Lagos Island, Nigeria</p>
+                                            <p class="text-sm text-gray-600 mt-1">+234 812 345 6789</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="flex items-center mt-3">
+                                        <input type="radio" name="default-address" class="mr-2">
+                                        <label class="text-sm text-gray-600">Default address</label>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <button class="mt-4 border border-dashed border-gray-300 rounded-lg p-3 w-full text-gray-600 hover:bg-gray-50 transition flex items-center justify-center">
+                                <i class="ri-add-line mr-2"></i>
+                                Add New Address
+                            </button>
+                        </div>
+                        
+                        <div class="mt-8">
+                            <h3 class="text-xl font-semibold mb-6">Payment Methods</h3>
+                            
+                            <div class="bg-gray-50 rounded-lg p-4 mb-4">
+                                <div class="flex justify-between items-start">
+                                    <div class="flex items-start">
+                                        <div class="w-10 h-10 flex items-center justify-center bg-blue-100 rounded-lg mr-3">
+                                            <i class="ri-bank-line text-blue-600"></i>
+                                        </div>
+                                        <div>
+                                            <h4 class="font-medium">First National Bank</h4>
+                                            <p class="text-sm text-gray-600">Account ending in 5678</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex space-x-2">
+                                        <button class="text-gray-400 hover:text-primary">
+                                            <i class="ri-pencil-line"></i>
+                                        </button>
+                                        <button class="text-gray-400 hover:text-red-500">
+                                            <i class="ri-delete-bin-line"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="bg-gray-50 rounded-lg p-4">
+                                <div class="flex justify-between items-start">
+                                    <div class="flex items-start">
+                                        <div class="w-10 h-10 flex items-center justify-center bg-purple-100 rounded-lg mr-3">
+                                            <i class="ri-visa-line text-purple-600"></i>
+                                        </div>
+                                        <div>
+                                            <h4 class="font-medium">Visa Card</h4>
+                                            <p class="text-sm text-gray-600">Card ending in 4321</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex space-x-2">
+                                        <button class="text-gray-400 hover:text-primary">
+                                            <i class="ri-pencil-line"></i>
+                                        </button>
+                                        <button class="text-gray-400 hover:text-red-500">
+                                            <i class="ri-delete-bin-line"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <button class="mt-4 border border-dashed border-gray-300 rounded-lg p-3 w-full text-gray-600 hover:bg-gray-50 transition flex items-center justify-center">
+                                <i class="ri-add-line mr-2"></i>
+                                Add New Payment Method
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--My Newsletter -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="bg-primary bg-opacity-10 rounded-2xl p-8 md:p-12">
+                <div class="max-w-xl mx-auto text-center">
+                    <h2 class="text-3xl font-bold mb-4">Join Our Newsletter</h2>
+                    <p class="text-gray-600 mb-8">Subscribe to get special offers, free giveaways, and beauty tips!</p>
+                    
+                    <div class="flex flex-col sm:flex-row gap-3">
+                        <input type="email" placeholder="Your email address" class="flex-1 px-4 py-3 rounded-lg border-none focus:outline-none focus:ring-2 focus:ring-primary">
+                        <button class="bg-primary text-white px-6 py-3 rounded-lg font-medium hover:bg-opacity-90 transition whitespace-nowrap">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--My Footer -->
+    <footer class="bg-white pt-16 pb-8">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+                <div>
+                    <a href="#" class="text-3xl font-['Pacifico'] text-primary mb-6 inline-block">LovethLuxe</a>
+                    <p class="text-gray-600 mb-6">Elevating your beauty and style with premium girly products. Handcrafted with love for the modern woman.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-100 flex items-center justify-center text-gray-600 hover:bg-primary hover:text-white transition">
+                            <i class="ri-instagram-line"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-100 flex items-center justify-center text-gray-600 hover:bg-primary hover:text-white transition">
+                            <i class="ri-facebook-line"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-100 flex items-center justify-center text-gray-600 hover:bg-primary hover:text-white transition">
+                            <i class="ri-twitter-x-line"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-100 flex items-center justify-center text-gray-600 hover:bg-primary hover:text-white transition">
+                            <i class="ri-pinterest-line"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="font-bold text-lg mb-6">Quick Links</h3>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-600 hover:text-primary">Home</a></li>
+                        <li><a href="#" class="text-gray-600 hover:text-primary">Shop</a></li>
+                        <li><a href="#" class="text-gray-600 hover:text-primary">About Us</a></li>
+                        <li><a href="#" class="text-gray-600 hover:text-primary">Contact</a></li>
+                        <li><a href="#" class="text-gray-600 hover:text-primary">FAQs</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="font-bold text-lg mb-6">Customer Service</h3>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-600 hover:text-primary">My Account</a></li>
+                        <li><a href="#" class="text-gray-600 hover:text-primary">Track Order</a></li>
+                        <li><a href="#" class="text-gray-600 hover:text-primary">Shipping Policy</a></li>
+                        <li><a href="#" class="text-gray-600 hover:text-primary">Returns & Refunds</a></li>
+                        <li><a href="#" class="text-gray-600 hover:text-primary">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="font-bold text-lg mb-6">Contact Us</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <div class="w-5 h-5 flex items-center justify-center mt-0.5 mr-3 text-primary">
+                                <i class="ri-map-pin-line"></i>
+                            </div>
+                            <span class="text-gray-600">123 Victoria Island, Lagos, Nigeria</span>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="w-5 h-5 flex items-center justify-center mt-0.5 mr-3 text-primary">
+                                <i class="ri-phone-line"></i>
+                            </div>
+                            <span class="text-gray-600">+234 812 345 6789</span>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="w-5 h-5 flex items-center justify-center mt-0.5 mr-3 text-primary">
+                                <i class="ri-mail-line"></i>
+                            </div>
+                            <span class="text-gray-600">hello@lovethluxe.com</span>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="w-5 h-5 flex items-center justify-center mt-0.5 mr-3 text-primary">
+                                <i class="ri-time-line"></i>
+                            </div>
+                            <span class="text-gray-600">Mon-Fri: 9am-6pm<br>Sat: 10am-4pm</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-200 pt-8">
+                <div class="flex flex-col md:flex-row justify-between items-center">
+                    <p class="text-gray-600 text-sm mb-4 md:mb-0">© 2025 LovethLuxe. All rights reserved.</p>
+                    
+                    <div class="flex items-center space-x-4">
+                        <div class="w-8 h-8 flex items-center justify-center">
+                            <i class="ri-visa-fill text-blue-700 ri-lg"></i>
+                        </div>
+                        <div class="w-8 h-8 flex items-center justify-center">
+                            <i class="ri-mastercard-fill text-orange-500 ri-lg"></i>
+                        </div>
+                        <div class="w-8 h-8 flex items-center justify-center">
+                            <i class="ri-paypal-fill text-blue-600 ri-lg"></i>
+                        </div>
+                        <div class="w-8 h-8 flex items-center justify-center">
+                            <i class="ri-bank-fill text-gray-700 ri-lg"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script id="chatWidgetScript">
+        document.addEventListener('DOMContentLoaded', function() {
+            const chatButton = document.getElementById('chatButton');
+            const chatWidget = document.getElementById('chatWidget');
+            const closeChat = document.getElementById('closeChat');
+            
+            chatButton.addEventListener('click', function() {
+                if (chatWidget.style.display === 'none' || chatWidget.style.display === '') {
+                    chatWidget.style.display = 'flex';
+                } else {
+                    chatWidget.style.display = 'none';
+                }
+            });
+            
+            closeChat.addEventListener('click', function() {
+                chatWidget.style.display = 'none';
+            });
+        });
+    </script>
+
+    <script id="productQuantityScript">
+        document.addEventListener('DOMContentLoaded', function() {
+            const quantityButtons = document.querySelectorAll('.border.border-gray-300.rounded.w-32 button');
+            const quantityInput = document.querySelector('.border.border-gray-300.rounded.w-32 input');
+            
+            if (quantityButtons.length === 2 && quantityInput) {
+                const decrementButton = quantityButtons[0];
+                const incrementButton = quantityButtons[1];
+                
+                decrementButton.addEventListener('click', function() {
+                    const currentValue = parseInt(quantityInput.value);
+                    if (currentValue > 1) {
+                        quantityInput.value = currentValue - 1;
+                    }
+                });
+                
+                incrementButton.addEventListener('click', function() {
+                    const currentValue = parseInt(quantityInput.value);
+                    quantityInput.value = currentValue + 1;
+                });
+            }
+        });
+    </script>
+
+    <script id="productThumbnailsScript">
+        document.addEventListener('DOMContentLoaded', function() {
+            const thumbnails = document.querySelectorAll('.grid.grid-cols-4.gap-4 .bg-gray-100');
+            
+            if (thumbnails.length > 0) {
+                thumbnails.forEach(thumbnail => {
+                    thumbnail.addEventListener('click', function() {
+                        // Remove border from all thumbnails
+                        thumbnails.forEach(t => t.classList.remove('border-2', 'border-primary'));
+                        
+                        // Add border to clicked thumbnail
+                        this.classList.add('border-2', 'border-primary');
+                        
+                        // Update main image (in a real app, you would change the src)
+                        const mainImage = document.querySelector('.bg-gray-100.rounded-lg.overflow-hidden.h-96 img');
+                        const thumbnailImage = this.querySelector('img');
+                        
+                        if (mainImage && thumbnailImage) {
+                            mainImage.src = thumbnailImage.src;
+                        }
+                    });
+                });
+            }
+        });
+    </script>
+
+    <script id="paymentMethodScript">
+        document.addEventListener('DOMContentLoaded', function() {
+            const paymentOptions = document.querySelectorAll('.grid.grid-cols-1.md\\:grid-cols-3.gap-4.mb-6 .border');
+            
+            if (paymentOptions.length > 0) {
+                paymentOptions.forEach(option => {
+                    option.addEventListener('click', function() {
+                        // Remove selected class from all options
+                        paymentOptions.forEach(opt => {
+                            opt.classList.remove('border-primary', 'bg-pink-50');
+                            opt.classList.add('border-gray-200');
+                            
+                            const radio = opt.querySelector('input[type="radio"]');
+                            if (radio) {
+                                radio.checked = false;
+                            }
+                        });
+                        
+                        // Add selected class to clicked option
+                        this.classList.remove('border-gray-200');
+                        this.classList.add('border-primary', 'bg-pink-50');
+                        
+                        const radio = this.querySelector('input[type="radio"]');
+                        if (radio) {
+                            radio.checked = true;
+                        }
+                    });
+                });
+            }
+        });
+    </script>
+
+    <script id="deliveryMethodScript">
+        document.addEventListener('DOMContentLoaded', function() {
+            const deliveryOptions = document.querySelectorAll('.grid.grid-cols-1.md\\:grid-cols-2.gap-4 .border');
+            
+            if (deliveryOptions.length > 0) {
+                deliveryOptions.forEach(option => {
+                    option.addEventListener('click', function() {
+                        // Remove selected class from all options
+                        deliveryOptions.forEach(opt => {
+                            opt.classList.remove('border-primary', 'bg-pink-50');
+                            opt.classList.add('border-gray-200');
+                            
+                            const radio = opt.querySelector('input[type="radio"]');
+                            if (radio) {
+                                radio.checked = false;
+                            }
+                        });
+                        
+                        // Add selected class to clicked option
+                        this.classList.remove('border-gray-200');
+                        this.classList.add('border-primary', 'bg-pink-50');
+                        
+                        const radio = this.querySelector('input[type="radio"]');
+                        if (radio) {
+                            radio.checked = true;
+                        }
+                    });
+                });
+            }
+        });
+    </script>
+</body>
+</html>
